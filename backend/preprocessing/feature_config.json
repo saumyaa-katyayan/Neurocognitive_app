@@ -1,0 +1,13 @@
+{
+  "questionnaire": {
+    "questions": ["q1", "q2", "q3", "q4", "q5"],
+    "question_text": {
+      "q1": "Do you often forget the current date, day, or time of day?",
+      "q2": "How often do you forget things that happened recently (within minutes or hours)?",
+      "q3": "How difficult is it for you to concentrate on a task for more than a few minutes?",
+      "q4": "Do you have difficulty making simple decisions such as what to eat or what to wear?",
+      "q5": "Do you forget routine tasks like taking medicines or turning off appliances?"
+    },
+    "gender_encoding": { "M": 1, "F": 0 }
+  }
+}
